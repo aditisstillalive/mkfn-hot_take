@@ -4,7 +4,7 @@ import { mkdirSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 
 const TAKE =
-  'An AI coding agent that writes the tests for its own code is grading its own homework, and it gives the bugs full marks.';
+  'An AI coding agent writing the tests for code it just wrote is grading its own homework, and it gives the bugs full marks.';
 
 const MAX_CHARS = 199;
 const chars = [...TAKE].length;
